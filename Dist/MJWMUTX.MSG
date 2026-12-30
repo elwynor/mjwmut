@@ -2454,7 +2454,7 @@ WELCOME {[0m[2J [1;33m๚         [0;35mÛ   [1mÛ    [0;35mÛ   [1mÛ [0;35mÜ
 PROMPTW {[0;1;36mSelect ([31mP[36m,[31mH[36m,[31mX[36m,[31m?[36m): } T Prompt for welcome screen
 
 
-INFO {[0;1;31mษอออออออออออออออออออออออออออ[36;44m MUTANTS! VERSION 4.00 [31;40mอออออออออออออออออออออออออออป
+INFO {[0;1;31mษอออออออออออออออออออออออออออ[36;44m MUTANTS! VERSION 4.00a[31;40mอออออออออออออออออออออออออออป
 บ                                                                             บ
 บ   [32mThe year is 2000 A.D. You are the controller of five types of Mutants!    [31mบ
 บ                                                                             บ
@@ -4588,21 +4588,8 @@ BLURB      - toggles blurbs on or off
 HLPDEAF {You can make yourself deaf to all noise heard in the world, such
 as footsteps, screaming, etc., by typing
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+DEAF       - toggles deafness on or off
+} T Help for deaf
 
 
 HLPTRD {Type SYS TRADE to turn this area into a trading shop.

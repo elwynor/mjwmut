@@ -117,7 +117,7 @@ init__mjwmut(void)
     merr=-1;
     stzcpy(mutantmod.descrp,gmdnam("MJWMUT.MDF"),MNMSIZ);
     mutstt=register_module(&mutantmod);
-    shocst("Mutants! v4.00","(C) Copyright 2026 Elwynor Technologies - www.elwynor.com");
+    shocst("Mutants! v4.00a","(C) Copyright 2026 Elwynor Technologies - www.elwynor.com");
 
     initrnd();
     dungdef();
@@ -898,7 +898,7 @@ rip_welcome(void)
     rip_move(320,230);
     rip_font_style(3,0,4);
     rip_color(4);
-    rip_text("Mutants! V4.00");
+    rip_text("Mutants! V4.00a");
     rip_font_style(3,0,2);
     rip_move(320,270);
     rip_text("(C) Elwynor Technologies");

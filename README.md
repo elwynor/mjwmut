@@ -6,7 +6,7 @@
          / /  / / /_/ / /_/ /_/ / / / / /_(__  )_/
         /_/  /_/\__,_/\__/\__,_/_/ /_/\__/____(_)
 
-                     version 4.00
+                     version 4.00a
              By: MajorWare and Eric Furrer
           Copyright (c) 2026 Elwynor Technologies
 </pre>
@@ -68,6 +68,9 @@
 
  In 2026, Elwynor Technologies acquired Metropolis and ported the module to
  The Major BBS V10, Worldgroup 3.2 and Worldgroup 2.
+
+ Version 4.00a corrects the message file: leaving the game showed the wrong
+ text, and many other messages were shifted the same way.
 
 ## LICENSE
 

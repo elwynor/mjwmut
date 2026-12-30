@@ -80,7 +80,7 @@ int genz[] = {0, 0, 0, 0};
 
 int maxrooms[100];
 
-char VERSION[] = {"v4.00"};
+char VERSION[] = {"v4.00a"};
 
 char BUFFER[255];
 char message[60];
